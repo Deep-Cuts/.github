@@ -25,4 +25,12 @@ Open tools and shared datasets for reading video game history: who made a game, 
 
 - **No games, BIOS, or keys, ever.** Nothing in Deep Cuts hosts or links to ROMs, disk images, BIOS files, or decryption keys, and nothing covers current-generation or encrypted consoles.
 - **Built on and linking back to public archives.** Data comes from Wikidata (CC0), Wikipedia (CC BY-SA 4.0, signed by revision), libretro-database, No-Intro, Redump, and community system sites (Lemon 64, ZXDB, Hall of Light, and others) linked as places worth visiting.
-- **Takedowns.** Send takedown or removal requests to `takedown@nathanielinman.com` or open an issue on the relevant repository. Removed frames or entries stay out of later releases.
+- **Takedowns.** Open an issue on the relevant repository or write to the address below (include the repo, dump sha1 or entry, and basis for removal). Removed frames or entries stay out of later releases.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deep-Cuts/brand/main/contact/takedown-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deep-Cuts/brand/main/contact/takedown-light.svg">
+    <img alt="Deep Cuts takedown email" src="https://raw.githubusercontent.com/Deep-Cuts/brand/main/contact/takedown-dark.svg" height="34">
+  </picture>
+</p>
